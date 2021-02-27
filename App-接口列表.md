@@ -135,7 +135,9 @@ Payload 建议：
 **Data:** 
 
 ```json
-{"chain_id": 1}
+{
+    "chain_id": 1 # 链ID
+}
 ```
 
 **Successful Response:**
