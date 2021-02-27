@@ -121,3 +121,32 @@ https://1a7a8fe3-01de-42fc-ba79-cdb9d4c42734.mock.pstmn.io/api/v1/func?app_id=1&
 Payload 建议：
 
 [Payload 建议](https://github.com/WeLightProject/WeLight-Basic-Info/blob/main/%E5%BE%AE%E8%8A%92%E9%93%BE%E5%AD%98%E8%AF%81%E8%A7%84%E5%88%99%E8%AE%BE%E8%AE%A1.md)
+
+## 3 Create Weid
+
+**接口描述:** 调取合约函数。
+
+**Path:** `/api/v1/weid/create`
+
+**Method:** Post
+
+**Params:** `appid`, `secret_key`
+
+**Data:** 
+
+```json
+{"chain_id": 1}
+```
+
+**Successful Response:**
+
+```json
+{
+    "error_code": 0,
+    "error_msg": "success",
+    "result": "did:weid:1:0x5e84ce01a3ecfb012e06b93d732eb4e1df047754"
+}
+```
+
+**Mock URL:**
+https://1a7a8fe3-01de-42fc-ba79-cdb9d4c42734.mock.pstmn.io/api/v1/weid/create?app_id=1&secret_key=fff
