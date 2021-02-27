@@ -59,3 +59,32 @@
     }
 ]
 ```
+
+## 2 Func
+
+**接口描述:** 调取合约函数。
+
+**Path:** `/api/v1/func`
+
+**Method:** Post
+
+**Params:** `appid`, `secret_key`
+
+**Data:** 
+
+```
+{
+    "contract_id": 1, # 合约id
+    "func": "newEvidence", # 函数名称
+    "params": {
+        "signer": "0x085154d302b49577252c17c9fd7fad354347b596", # 签名人，如果是存证合约，签名人是`init_params`中的人
+        "evidence": [payload] # 存证内容
+    }
+}
+```
+
+**附:** 
+
+Payload 建议：
+
+[](https://github.com/WeLightProject/WeLight-Basic-Info/blob/main/%E5%BE%AE%E8%8A%92%E9%93%BE%E5%AD%98%E8%AF%81%E8%A7%84%E5%88%99%E8%AE%BE%E8%AE%A1.md)
