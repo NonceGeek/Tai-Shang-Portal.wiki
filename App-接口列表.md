@@ -1,10 +1,15 @@
 ## 1 Get Contracts
+
 **接口描述:** 拿到该App所拥有的合约信息
+
 **Path:** `/api/v1/contracts`
+
 **Method:** GET
+
 **Params: ** `appid`, `secret_key`
 
 **Successful Response: **
+
 ```
 [
     {
