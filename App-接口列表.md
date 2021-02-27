@@ -6,11 +6,11 @@
 
 **Method:** GET
 
-**Params: ** `appid`, `secret_key`
+**Params:** `appid`, `secret_key`
 
-**Successful Response: **
+**Successful Response:**
 
-```
+```json
 [
     {
         "description": "柏链存证合约", # 合约描述
