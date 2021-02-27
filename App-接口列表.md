@@ -83,6 +83,31 @@
 }
 ```
 
+**Successful Response:**
+
+```json
+{
+    "result": {
+        "contract_id": 1,
+        "description": null,
+        "id": 10,
+        "inserted_at": "2021-02-27T02:09:04",
+        "key": "0x65f702f98b05b96a47d40e7582a618fa15cc5dbd",
+        "owners": [
+            "0x085154d302b49577252c17c9fd7fad354347b596"
+        ],
+        "signers": [
+            "0x085154d302b49577252c17c9fd7fad354347b596"
+        ],
+        "tx_id": "0x855f072a0eae73e89352d91db62c4d1eed16dc57361c3b28a8b1c807faae0951",
+        "updated_at": "2021-02-27T02:09:04",
+        "value": "{}"
+    },
+    "error_code": 0,
+    "error_msg": "success"
+}
+```
+
 **附:** 
 
 Payload 建议：
