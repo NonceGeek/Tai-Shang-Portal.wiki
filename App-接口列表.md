@@ -60,6 +60,10 @@
 ]
 ```
 
+**Mock URL:**
+
+https://1a7a8fe3-01de-42fc-ba79-cdb9d4c42734.mock.pstmn.io/api/v1/contracts?app_id=1&secret_key=fff
+
 ## 2 Func
 
 **接口描述:** 调取合约函数。
@@ -107,6 +111,10 @@
     "error_msg": "success"
 }
 ```
+
+**Mock URL:**
+
+https://1a7a8fe3-01de-42fc-ba79-cdb9d4c42734.mock.pstmn.io/api/v1/func?app_id=1&secret_key=fff
 
 **附:** 
 
