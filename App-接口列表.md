@@ -72,7 +72,7 @@
 
 **Data:** 
 
-```
+```json
 {
     "contract_id": 1, # 合约id
     "func": "newEvidence", # 函数名称
@@ -87,4 +87,4 @@
 
 Payload 建议：
 
-[](https://github.com/WeLightProject/WeLight-Basic-Info/blob/main/%E5%BE%AE%E8%8A%92%E9%93%BE%E5%AD%98%E8%AF%81%E8%A7%84%E5%88%99%E8%AE%BE%E8%AE%A1.md)
+[Payload 建议](https://github.com/WeLightProject/WeLight-Basic-Info/blob/main/%E5%BE%AE%E8%8A%92%E9%93%BE%E5%AD%98%E8%AF%81%E8%A7%84%E5%88%99%E8%AE%BE%E8%AE%A1.md)
