@@ -2,7 +2,7 @@
 
 **接口描述:** 拿到该App所拥有的合约信息
 
-**Path:** `/api/v1/contracts`
+**Path:** `welight/api/v1/contracts`
 
 **Method:** GET
 
@@ -68,7 +68,7 @@ https://1a7a8fe3-01de-42fc-ba79-cdb9d4c42734.mock.pstmn.io/api/v1/contracts?app_
 
 **接口描述:** 调取合约函数。
 
-**Path:** `/api/v1/func`
+**Path:** `welight/api/v1/func`
 
 **Method:** Post
 
@@ -126,7 +126,7 @@ Payload 建议：
 
 **接口描述:** 调取合约函数。
 
-**Path:** `/api/v1/weid/create`
+**Path:** `welight/api/v1/weid/create`
 
 **Method:** Post
 
