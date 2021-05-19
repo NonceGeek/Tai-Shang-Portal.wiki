@@ -1,20 +1,71 @@
-## 1 Get Contracts
+> AUTO Generate by Postman Collection using [Docgen](https://github.com/thedevsaddam/docgen).
 
-**接口描述:** 拿到该App所拥有的合约信息
+# WeLight-Portal
 
-**Path:** `welight/api/v1/contracts`
+APIs about WeLight Portal.
 
-**Method:** GET
+## Indices
 
-**Params:** `appid`, `secret_key`
+* [contract_interactor](#contract_interactor)
 
-**Successful Response:**
+  * [get_contracts](#1-get_contracts)
+  * [interact_with_contract](#2-interact_with_contract)
 
-```json
+* [weidentity_interactor](#weidentity_interactor)
+
+  * [create_weid](#1-create_weid)
+
+
+--------
+
+
+## contract_interactor
+
+### 1. get_contracts
+
+
+
+***Endpoint:***
+
+```bash
+Method: GET
+Type: 
+URL: {{host}}:{{http_port}}/welight/api/v1/contracts
+```
+
+
+
+***Query params:***
+
+| Key | Value | Description |
+| --- | ------|-------------|
+| app_id | 1 |  |
+| secret_key | {{secret_key}} |  |
+
+
+
+***More example Requests/Responses:***
+
+
+##### I. Example Request: get_contracts
+
+
+
+***Query:***
+
+| Key | Value | Description |
+| --- | ------|-------------|
+| app_id | 1 |  |
+| secret_key | {{secret_key}} |  |
+
+
+
+##### I. Example Response: get_contracts
+```js
 [
     {
-        "description": "柏链存证合约", # 合约描述
-        "events": [ # 合约事件
+        "description": "柏链存证合约",
+        "events": [
             {
                 "args": [
                     {
@@ -25,71 +76,97 @@
                 ],
                 "name": "addSignaturesEvent"
             }
+            // …………
         ],
-        "funcs": [ # 合约函数
-            {
-                "inputs": [],
-                "name": "getEvidence",
-                "outputs": [
-                    {
-                        "indexed": null,
-                        "name": "",
-                        "type": "string"
-                    },
-                    {
-                        "indexed": null,
-                        "name": "",
-                        "type": "address[]"
-                    },
-                    {
-                        "indexed": null,
-                        "name": "",
-                        "type": "address[]"
-                    }
-                ]
-            }
-        ],
-        "id": 1, # 合约id
-        "init_params": { # 合约初始值
+        "id": 1,
+        "init_params": {
             "evidenceSigners": [
                 "0x085154d302b49577252c17c9fd7fad354347b596"
             ]
         },
-        "type": "Evidence" # 合约类型
+        "type": "Evidence"
     }
 ]
 ```
 
-**Mock URL:**
 
-https://1a7a8fe3-01de-42fc-ba79-cdb9d4c42734.mock.pstmn.io/api/v1/contracts?app_id=1&secret_key=fff
+***Status Code:*** 200
 
-## 2 Func
+<br>
 
-**接口描述:** 调取合约函数。
 
-**Path:** `welight/api/v1/func`
 
-**Method:** Post
+### 2. interact_with_contract
 
-**Params:** `appid`, `secret_key`
 
-**Data:** 
 
-```json
+***Endpoint:***
+
+```bash
+Method: POST
+Type: RAW
+URL: {{host}}:{{httpport}}/welight/api/v1/contract/func
+```
+
+
+
+***Query params:***
+
+| Key | Value | Description |
+| --- | ------|-------------|
+| app_id | 1 |  |
+| secret_key | {{secret_key}} |  |
+
+
+
+***Body:***
+
+```js        
 {
-    "contract_id": 1, # 合约id
-    "func": "newEvidence", # 函数名称
+    "contract_id": 1,
+    "func": "newEvidence",
     "params": {
-        "signer": "0x085154d302b49577252c17c9fd7fad354347b596", # 签名人，如果是存证合约，签名人是`init_params`中的人
-        "evidence": [payload] # 存证内容
+        "signer": "0xbf1731dc34c4c6f9cb034b9386931318f365bda3",
+        "evidence": "{'resource':'642e92efb79421734881b53e1e1b18b6','app_id':'1','operator':'did:weid:1:0xc67cfde9ea960c4eb449f84b3127770034174c8c','action':'behavior.study.plan.task'}"
     }
 }
 ```
 
-**Successful Response:**
 
-```json
+
+***More example Requests/Responses:***
+
+
+##### I. Example Request: interact_with_contract
+
+
+
+***Query:***
+
+| Key | Value | Description |
+| --- | ------|-------------|
+| app_id | 1 |  |
+| secret_key | {{secret_key}} |  |
+
+
+
+***Body:***
+
+```js        
+{
+    "contract_id": 1,
+    "func": "newEvidence",
+    "params": {
+        "signer": "0x085154d302b49577252c17c9fd7fad354347b596",
+        "evidence": "{'resource':'642e92efb79421734881b53e1e1b18b6','app_id':'1','operator':'did:weid:1:0xc67cfde9ea960c4eb449f84b3127770034174c8c','action':'behavior.study.plan.task'}"
+    }
+}
+```
+
+
+
+##### I. Example Response: interact_with_contract
+```js
 {
     "result": {
         "contract_id": 1,
@@ -112,37 +189,74 @@ https://1a7a8fe3-01de-42fc-ba79-cdb9d4c42734.mock.pstmn.io/api/v1/contracts?app_
 }
 ```
 
-**Mock URL:**
 
-https://1a7a8fe3-01de-42fc-ba79-cdb9d4c42734.mock.pstmn.io/api/v1/func?app_id=1&secret_key=fff
+***Status Code:*** 200
 
-**附:** 
+<br>
 
-Payload 建议：
 
-[Payload 建议](https://github.com/WeLightProject/WeLight-Basic-Info/blob/main/%E5%BE%AE%E8%8A%92%E9%93%BE%E5%AD%98%E8%AF%81%E8%A7%84%E5%88%99%E8%AE%BE%E8%AE%A1.md)
 
-## 3 Create Weid
+## weidentity_interactor
 
-**接口描述:** 调取合约函数。
 
-**Path:** `welight/api/v1/weid/create`
 
-**Method:** Post
+### 1. create_weid
 
-**Params:** `appid`, `secret_key`
 
-**Data:** 
 
-```json
-{
-    "chain_id": 1 # 链ID
-}
+***Endpoint:***
+
+```bash
+Method: POST
+Type: RAW
+URL: {{host}}:{{httpport}}/welight/api/v1/weid/create
 ```
 
-**Successful Response:**
 
-```json
+
+***Query params:***
+
+| Key | Value | Description |
+| --- | ------|-------------|
+| app_id | 1 |  |
+| secret_key | {{secret_key}} |  |
+
+
+
+***Body:***
+
+```js        
+{"chain_id": 1}
+```
+
+
+
+***More example Requests/Responses:***
+
+
+##### I. Example Request: create_weid
+
+
+
+***Query:***
+
+| Key | Value | Description |
+| --- | ------|-------------|
+| app_id | 1 |  |
+| secret_key | {{secret_key}} |  |
+
+
+
+***Body:***
+
+```js        
+{"chain_id": 1}
+```
+
+
+
+##### I. Example Response: create_weid
+```js
 {
     "error_code": 0,
     "error_msg": "success",
@@ -150,5 +264,13 @@ Payload 建议：
 }
 ```
 
-**Mock URL:**
-https://1a7a8fe3-01de-42fc-ba79-cdb9d4c42734.mock.pstmn.io/api/v1/weid/create?app_id=1&secret_key=fff
+
+***Status Code:*** 200
+
+<br>
+
+
+
+---
+[Back to top](#welight-portal)
+> Made with &#9829; by [thedevsaddam](https://github.com/thedevsaddam) | Generated at: 2021-05-19 14:55:42 by [docgen](https://github.com/thedevsaddam/docgen)
