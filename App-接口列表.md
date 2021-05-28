@@ -27,7 +27,7 @@ APIs about WeLight Portal.
 
 ## contract_interactor
 
-
+合约交互合集。
 
 ### 1. get_contracts
 
@@ -208,11 +208,11 @@ URL: {{host}}:{{httpport}}/welight/api/v1/contract/func
 
 ## token_interactor
 
-
+积分交互合集。
 
 ### 1. ft_get_balance
 
-
+同质化积分获取余额
 
 ***Endpoint:***
 
@@ -226,12 +226,12 @@ URL: {{host}}:{{http_port}}/welight/api/v1/ft/get_balance
 
 ***Query params:***
 
-| Key           | Value          | Description |
-| ------------- | -------------- | ----------- |
-| app_id        | 1              |             |
-| token_address | {{token_addr}} |             |
-| secret_key    | {{secret_key}} |             |
-| addr          | {{addr}}       |             |
+| Key           | Value          | Description      |
+| ------------- | -------------- | ---------------- |
+| app_id        | 1              | 应用id           |
+| token_address | {{token_addr}} | 合约地址         |
+| secret_key    | {{secret_key}} | 应用密钥         |
+| addr          | {{addr}}       | 要查询的账户地址 |
 
 
 
@@ -244,12 +244,12 @@ URL: {{host}}:{{http_port}}/welight/api/v1/ft/get_balance
 
 ***Query:***
 
-| Key           | Value          | Description |
-| ------------- | -------------- | ----------- |
-| app_id        | 1              |             |
-| token_address | {{token_addr}} |             |
-| secret_key    | {{secret_key}} |             |
-| addr          | {{addr}}       |             |
+| Key           | Value   | Description |
+| ------------- | ------- | ----------- |
+| app_id        | 1       |             |
+| token_address | 0xabcde |             |
+| secret_key    | Fff     |             |
+| addr          | 0xddddd |             |
 
 
 
@@ -274,7 +274,7 @@ URL: {{host}}:{{http_port}}/welight/api/v1/ft/get_balance
 
 ### 2. ft_get_token_info
 
-
+同质化积分获取积分信息
 
 ***Endpoint:***
 
@@ -288,11 +288,11 @@ URL: {{host}}:{{http_port}}/welight/api/v1/ft/get_token_info
 
 ***Query params:***
 
-| Key           | Value          | Description |
-| ------------- | -------------- | ----------- |
-| app_id        | 1              |             |
-| token_address | {{token_addr}} |             |
-| secret_key    | {{secret_key}} |             |
+| Key           | Value          | Description  |
+| ------------- | -------------- | ------------ |
+| app_id        | 1              | 应用id       |
+| token_address | {{token_addr}} | 积分合约地址 |
+| secret_key    | {{secret_key}} | 应用密钥     |
 
 
 
@@ -339,7 +339,7 @@ URL: {{host}}:{{http_port}}/welight/api/v1/ft/get_token_info
 
 ### 3. ft_transfer
 
-
+同质化积分转账
 
 ***Endpoint:***
 
@@ -383,11 +383,11 @@ URL: {{host}}:{{http_port}}/welight/api/v1/ft/transfer
 
 ***Query:***
 
-| Key           | Value          | Description |
-| ------------- | -------------- | ----------- |
-| app_id        | 1              |             |
-| token_address | {{token_addr}} |             |
-| secret_key    | {{secret_key}} |             |
+| Key           | Value          | Description  |
+| ------------- | -------------- | ------------ |
+| app_id        | 1              | 应用id       |
+| token_address | {{token_addr}} | 积分合约地址 |
+| secret_key    | {{secret_key}} | 应用密钥     |
 
 
 
@@ -395,9 +395,9 @@ URL: {{host}}:{{http_port}}/welight/api/v1/ft/transfer
 
 ```js        
 {
-    "from": "0x5e84ce01a3ecfb012e06b93d732eb4e1df047754",
-    "to":  "0x5e84ce01a3ecfb012e06b93d732eb4e1df047755",
-    "amount": 10000 
+    "from": "0x5e84ce01a3ecfb012e06b93d732eb4e1df047754", //from地址
+    "to":  "0x5e84ce01a3ecfb012e06b93d732eb4e1df047755", //to地址
+    "amount": 10000  //转账金额（整型）
     // Integer but not Float
 }
 ```
@@ -468,7 +468,7 @@ URL: {{host}}:{{http_port}}/welight/api/v1/ft/transfer
 
 ## weidentity_interactor
 
-
+数字身份交互合集。
 
 ### 1. create_weid
 
@@ -496,7 +496,7 @@ URL: {{host}}:{{httpport}}/welight/api/v1/weid/create
 ***Body:***
 
 ```js        
-{"chain_id": 1}
+{"chain_id": 1} // 链id
 ```
 
 
