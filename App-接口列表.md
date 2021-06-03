@@ -11,7 +11,7 @@ APIs about WeLight Portal.
   * [get_contracts](#1-get_contracts)
   * [interact_with_contract](#2-interact_with_contract)
 
-* [token_interactor](#token_interactor)
+* [ft_interactor](#ft_interactor)
 
   * [ft_get_balance](#1-ft_get_balance)
   * [ft_get_token_info](#2-ft_get_token_info)
@@ -21,6 +21,9 @@ APIs about WeLight Portal.
 
   * [create_weid](#1-create_weid)
 
+* [nft_interator](#nft_interator)
+
+* [nft_get_balance](#1-nft_get_balance)
 
 --------
 
@@ -206,7 +209,7 @@ URL: {{host}}:{{httpport}}/welight/api/v1/contract/func
 
 
 
-## token_interactor
+## ft_interactor
 
 积分交互合集。
 
@@ -540,7 +543,72 @@ URL: {{host}}:{{httpport}}/welight/api/v1/weid/create
 
 <br>
 
+## nft_interator
 
+
+
+### 1. nft_get_balance
+
+
+
+***Endpoint:***
+
+```bash
+Method: GET
+Type: 
+URL: {{host}}:{{http_port}}/welight/api/v1/nft/get_balance
+```
+
+
+
+***Query params:***
+
+| Key           | Value          | Description |
+| ------------- | -------------- | ----------- |
+| app_id        | 1              |     同ft    |
+| token_address | {{token_addr}} |     同ft    |  
+| secret_key    | {{secret_key}} |     同ft    |
+
+
+
+***More example Requests/Responses:***
+
+
+##### I. Example Request: nft_get_balance
+
+
+
+***Query:***
+
+| Key           | Value          | Description |
+| ------------- | -------------- | ----------- |
+| app_id        | 1              |     同FT    |
+| token_address | {{token_addr}} |     同FT    |
+| secret_key    | {{secret_key}} |     同FT    |
+
+
+
+##### I. Example Response: nft_get_balance
+
+```js
+[
+    {
+        "token_id": "01",
+        "URI": "https://www.baidu.com"
+        // 可能有其它参数
+    },
+    {
+        "token_id": "02",
+        "URI": "https://www.baidu.com"
+        // 可能有其它参数
+    }    
+]
+```
+
+
+***Status Code:*** 0
+
+<br>
 
 ---
 
