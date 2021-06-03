@@ -582,9 +582,9 @@ URL: {{host}}:{{http_port}}/welight/api/v1/nft/get_balance
 
 | Key           | Value          | Description |
 | ------------- | -------------- | ----------- |
-| app_id        | 1              |     同FT    |
-| token_address | {{token_addr}} |     同FT    |
-| secret_key    | {{secret_key}} |     同FT    |
+| app_id        | 1              |     同ft    |
+| token_address | {{token_addr}} |     同ft    |
+| secret_key    | {{secret_key}} |     同ft    |
 | addr          | {{addr}}       |     同ft    |
 
 
