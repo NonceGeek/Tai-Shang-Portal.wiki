@@ -23,7 +23,7 @@ APIs about WeLight Portal.
 
 * [nft_interator](#nft_interator)
 
-* [nft_get_balance](#1-nft_get_balance)
+  * [nft_get_balance](#1-nft_get_balance)
 
 --------
 
