@@ -606,7 +606,7 @@ URL: {{host}}:{{http_port}}/welight/api/v1/nft/get_balance
 ```
 
 
-***Status Code:*** 0
+***Status Code:*** 200
 
 <br>
 
